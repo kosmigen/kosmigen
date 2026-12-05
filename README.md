@@ -1,6 +1,6 @@
 <img src="header.svg" alt="Hello! Here is kosmigen"/>
 
-目前在成都，专注于 AI Agent 与新兴事件交通预测
+📍 Chengdu · MSc student · Aspiring software engineer. 科研偶有枯燥，但人生值得。
 
 个人网站 [Kosmigen](https://kosmigen.github.io/PureLearning/) · [X @kosmigen](https://x.com/kosmigen)
 
